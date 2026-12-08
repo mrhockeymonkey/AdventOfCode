@@ -1,5 +1,17 @@
 {
     "python.pythonPath": "C:\\Python38\\python.exe",
     "python.linting.pylintEnabled": true,
-    "python.linting.enabled": true
+    "python.linting.enabled": true,
+    "rust-analyzer.linkedProjects": [
+        "2025/day-3/Cargo.toml"
+    ],
+    "[rust]": {
+        "editor.defaultFormatter": "rust-lang.rust-analyzer",
+        "editor.formatOnSave": true
+        // "editor.quickSuggestions": {
+        //     "other": true,
+        //     "comments": false,
+        //     "strings": true
+        // }
+    }
 }
